@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="69bfded5-67b5-48c4-8eae-738070ad33e4" name="Changes" comment="chore: added working version of expo with gluestack in monorepo setup (still testing)">
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/index.next15.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/index.web.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/script.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/apps/mobile/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/apps/mobile/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/apps/mobile/src/app/(tabs)/demo/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/apps/mobile/src/app/(tabs)/demo/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/apps/mobile/src/app/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/apps/mobile/src/app/_layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/index.ts" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="main" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="33jVkzHv89ZLXBInOPqGF9XvHwk" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "feat/starter",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/t/packages/ui/src/gluestack-provider",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "prettierjs.PrettierConfiguration.Package": "C:\\t\\node_modules\\prettier",
+    "settings.editor.selected.configurable": "settings.javascript.prettier",
+    "ts.external.directory.path": "C:\\t\\apps\\mobile\\node_modules\\typescript\\lib",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="ReactDesignerToolWindowState">
+    <option name="myId2Visible">
+      <map>
+        <entry key="com.intellij.reactbuddy.reactComponents" value="false" />
+        <entry key="com.intellij.reactbuddy.reactInspector" value="false" />
+        <entry key="com.intellij.reactbuddy.storybook" value="false" />
+      </map>
+    </option>
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\t\packages\ui\src\gluestack-provider" />
+      <recent name="C:\t" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\t\packages\ui\src" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-822845ee3bb5-JavaScript-WS-243.23654.157" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="69bfded5-67b5-48c4-8eae-738070ad33e4" name="Changes" comment="" />
+      <created>1759830614725</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1759830614725</updated>
+      <workItem from="1759830617434" duration="3487000" />
+      <workItem from="1759908517923" duration="399000" />
+      <workItem from="1759908930664" duration="56000" />
+      <workItem from="1759908992648" duration="72000" />
+      <workItem from="1759909077575" duration="1140000" />
+      <workItem from="1759910369532" duration="6870000" />
+    </task>
+    <task id="LOCAL-00001" summary="chore: init working web &amp; native solution">
+      <option name="closed" value="true" />
+      <created>1759834236331</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1759834236331</updated>
+    </task>
+    <task id="LOCAL-00002" summary="chore: added working version of expo with gluestack in monorepo setup (still testing)">
+      <option name="closed" value="true" />
+      <created>1759915919278</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1759915919278</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="chore: init working web &amp; native solution" />
+    <MESSAGE value="chore: added working version of expo with gluestack in monorepo setup (still testing)" />
+    <option name="LAST_COMMIT_MESSAGE" value="chore: added working version of expo with gluestack in monorepo setup (still testing)" />
+  </component>
+</project>

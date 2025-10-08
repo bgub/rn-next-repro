@@ -1,7 +1,8 @@
 import { Text, View,  ScrollView, Pressable } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Link } from "expo-router";
-import {Button, ButtonText} from "ui";
+import {Alert, AlertIcon, AlertText, Box, Button, ButtonIcon, ButtonText} from "ui";
+import {AlertCircleIcon, PlusCircleIcon} from "lucide-react-native";
 
 export default function Demo() {
   return (
@@ -33,7 +34,20 @@ export default function Demo() {
           {/* Button Component */}
             <Text className="text-lg font-semibold text-gray-900 mb-4">Button</Text>
             <View className="gap-3">
-              <Button>
+              <Button size="xl">
+                <ButtonIcon as={PlusCircleIcon} />
+                <ButtonText>
+                  Test
+                </ButtonText>
+              </Button>
+              <Button size="xl" variant="outline">
+                <ButtonIcon as={PlusCircleIcon} />
+                <ButtonText>
+                  Test
+                </ButtonText>
+              </Button>
+              <Button size="xl" variant="link">
+                <ButtonIcon as={PlusCircleIcon} />
                 <ButtonText>
                   Test
                 </ButtonText>
@@ -41,11 +55,19 @@ export default function Demo() {
             </View>
 
           {/* Card Component */}
-            <Text className="text-lg font-semibold text-gray-900 mb-4">Card</Text>
-              <Text className="text-gray-700 text-sm">
-                This nested card demonstrates consistent spacing and styling across platforms.
-                The same component works identically on web.
-              </Text>
+            <Text className="text-lg font-semibold text-gray-900 mb-4">Alert</Text>
+            <View>
+              <Alert variant="solid" action="error">
+                <AlertIcon as={AlertCircleIcon} />
+                <AlertText>
+                  This is an alert text
+                </AlertText>
+              </Alert>
+            </View>
+
+          <Box className="bg-primary-500 p-5">
+            <Text className="text-typography-0">This is the Box</Text>
+          </Box>
 
           {/* How It Works */}
             <View className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-4">
