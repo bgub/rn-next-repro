@@ -12,13 +12,20 @@
     "@types/react": "^19",
     "eslint": "^9",
     "eslint-config-expo": "~9.2.0",
-    "expo": "~53.0.22",
-    "nativewind": "^4.1.23",
+    "expo": "~54.0.12",
+    "nativewind": "^4.2.1",
     "typescript": "^5"
   },
   "peerDependencies": {
-    "react": "19.1.0",
-    "react-native": "0.81.4"
+    "@gluestack-ui/core": "^3.0.10",
+    "@gluestack-ui/nativewind-utils": "^1.0.28",
+    "@gluestack-ui/utils": "^3.0.7",
+    "react": "*",
+    "react-dom": "*",
+    "react-native": "^*",
+    "react-native-css-interop": "^0.2.1",
+    "react-native-reanimated": ">=4",
+    "react-native-svg": ">=15.12"
   },
   "dependencies": {
     "tailwind-merge": "^3.3.1",

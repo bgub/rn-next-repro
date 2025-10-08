@@ -1,7 +1,7 @@
 import { Text, View, ScrollView, Pressable } from "react-native";
-import { Card } from "ui";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Link } from "expo-router";
+
 export default function Home() {
   return (
     <SafeAreaView className="flex-1 bg-gray-50" edges={['top', 'left', 'right']}>
@@ -39,7 +39,6 @@ export default function Home() {
             Tech Stack
           </Text>
           <View className="gap-3">
-            <Card variant="elevated">
               <View className="flex-row items-center gap-3">
                 <View className="w-10 h-10 bg-blue-600 rounded-lg items-center justify-center">
                   <Text className="text-white text-lg">📱</Text>
@@ -49,9 +48,7 @@ export default function Home() {
                   <Text className="text-sm text-gray-600">React Native</Text>
                 </View>
               </View>
-            </Card>
 
-            <Card variant="elevated">
               <View className="flex-row items-center gap-3">
                 <View className="w-10 h-10 bg-black rounded-lg items-center justify-center">
                   <Text className="text-white text-sm font-bold">N</Text>
@@ -61,9 +58,7 @@ export default function Home() {
                   <Text className="text-sm text-gray-600">React framework</Text>
                 </View>
               </View>
-            </Card>
 
-            <Card variant="elevated">
               <View className="flex-row items-center gap-3">
                 <View className="w-10 h-10 bg-cyan-500 rounded-lg items-center justify-center">
                   <Text className="text-white text-lg">🎨</Text>
@@ -73,9 +68,7 @@ export default function Home() {
                   <Text className="text-sm text-gray-600">NativeWind</Text>
                 </View>
               </View>
-            </Card>
 
-            <Card variant="elevated">
               <View className="flex-row items-center gap-3">
                 <View className="w-10 h-10 bg-red-500 rounded-lg items-center justify-center">
                   <Text className="text-white text-sm font-bold">T</Text>
@@ -85,7 +78,6 @@ export default function Home() {
                   <Text className="text-sm text-gray-600">Monorepo</Text>
                 </View>
               </View>
-            </Card>
           </View>
         </View>
 
@@ -94,7 +86,6 @@ export default function Home() {
           <Text className="text-xl font-semibold text-gray-900 mb-4 text-center">
             What&apos;s Included
           </Text>
-          <Card variant="elevated">
             <View className="gap-3">
               <View className="flex-row items-center gap-3">
                 <Text className="text-green-600 text-sm">✓</Text>
@@ -121,12 +112,10 @@ export default function Home() {
                 <Text className="text-gray-700 flex-1">Clean architecture</Text>
               </View>
             </View>
-          </Card>
         </View>
 
         {/* Quick Start */}
         <View className="mb-8">
-          <Card>
             <View className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-4">
               <Text className="text-lg font-semibold text-gray-900 mb-3 text-center">
                 Quick Start
@@ -139,12 +128,10 @@ export default function Home() {
                 Starts both web and mobile apps with hot reload
               </Text>
             </View>
-          </Card>
         </View>
 
         {/* Demo */}
         <View className="items-center">
-          <Card variant="elevated">
             <View className="items-center p-2">
               <Text className="text-lg font-semibold text-gray-900 mb-2 text-center">
                 Demo
@@ -163,7 +150,6 @@ export default function Home() {
                 </Pressable>
               </Link>
             </View>
-          </Card>
         </View>
       </ScrollView>
     </SafeAreaView>

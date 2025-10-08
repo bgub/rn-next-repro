@@ -1,8 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { Text } from 'react-native'
-import { Button, Card } from 'ui'
+import { Button, ButtonText } from 'ui'
 
 export default function Page() {
   return (
@@ -35,27 +34,13 @@ export default function Page() {
           <div className="bg-white rounded-lg shadow-sm p-6 border border-gray-100">
             <h2 className="text-lg font-semibold text-gray-900 mb-4">Button</h2>
             <div className="space-y-3">
-              <Button
-                title="Primary Button"
-                onPress={() => alert('Works on web!')}
-              />
-              <Button
-                title="Secondary Button"
-                variant="secondary"
-                onPress={() => alert('Same component, different style')}
-              />
+
             </div>
           </div>
 
           {/* Card Component */}
           <div className="bg-white rounded-lg shadow-sm p-6 border border-gray-100">
             <h2 className="text-lg font-semibold text-gray-900 mb-4">Card</h2>
-            <Card variant="default">
-              <Text className="text-gray-700 text-sm">
-                This nested card demonstrates consistent spacing and styling across platforms.
-                The same component works identically on mobile.
-              </Text>
-            </Card>
           </div>
 
           {/* How It Works */}

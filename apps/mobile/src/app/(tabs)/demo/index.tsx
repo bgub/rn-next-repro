@@ -1,7 +1,7 @@
-import { Text, View, Alert, ScrollView, Pressable } from "react-native";
-import { Button, Card } from "ui";
+import { Text, View,  ScrollView, Pressable } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Link } from "expo-router";
+import {Button, ButtonText} from "ui";
 
 export default function Demo() {
   return (
@@ -31,34 +31,23 @@ export default function Demo() {
         <View className="gap-6">
 
           {/* Button Component */}
-          <Card variant="elevated">
             <Text className="text-lg font-semibold text-gray-900 mb-4">Button</Text>
             <View className="gap-3">
-              <Button
-                title="Primary Button"
-                onPress={() => Alert.alert('Success', 'Works natively on mobile!')}
-              />
-              <Button
-                title="Secondary Button"
-                variant="secondary"
-                onPress={() => Alert.alert('Info', 'Same component, different style')}
-              />
+              <Button>
+                <ButtonText>
+                  Test
+                </ButtonText>
+              </Button>
             </View>
-          </Card>
 
           {/* Card Component */}
-          <Card variant="elevated">
             <Text className="text-lg font-semibold text-gray-900 mb-4">Card</Text>
-            <Card variant="default">
               <Text className="text-gray-700 text-sm">
                 This nested card demonstrates consistent spacing and styling across platforms.
                 The same component works identically on web.
               </Text>
-            </Card>
-          </Card>
 
           {/* How It Works */}
-          <Card>
             <View className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-4">
               <Text className="text-lg font-semibold text-gray-900 mb-3">How It Works</Text>
               <Text className="text-gray-600 text-sm mb-4 leading-5">
@@ -84,7 +73,6 @@ export default function Demo() {
                 </View>
               </View>
             </View>
-          </Card>
 
         </View>
 
@@ -106,11 +94,9 @@ export default function Demo() {
 
         {/* Footer */}
         <View className="mt-8">
-          <Card>
             <Text className="text-gray-600 text-center text-sm">
               Same components • Different platforms • One codebase
             </Text>
-          </Card>
         </View>
       </ScrollView>
     </SafeAreaView>
