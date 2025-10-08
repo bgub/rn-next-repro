@@ -17,7 +17,7 @@
   "dependencies": {
     "@gluestack/ui-next-adapter": "^3.0.3",
     "dom-helpers": "^6.0.1",
-    "lucide-react": "^0.545.0",
+    "lucide-react-native": "^0.545.0",
     "nativewind": "4.2.1",
     "next": "15.5.0",
     "react": "^19",

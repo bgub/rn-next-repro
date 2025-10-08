@@ -1,3 +1,4 @@
+import { AlertCircleIcon } from "lucide-react-native";
 import Link from "next/link";
 import { Alert, AlertIcon, AlertText, Button, ButtonText, Heading } from "ui";
 
@@ -21,10 +22,11 @@ export default function Home() {
           <Heading size="4xl">This is a heading</Heading>
 
           <Alert action="error" variant="solid">
+            <AlertCircleIcon />
             <AlertText>This is a warning text</AlertText>
           </Alert>
 
-          <Button className="px-20 bg-green-500">
+          <Button className="px-20 ">
             <ButtonText>Hello</ButtonText>
           </Button>
 
