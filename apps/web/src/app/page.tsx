@@ -1,4 +1,5 @@
-import Link from 'next/link'
+import Link from "next/link";
+import { Alert, AlertIcon, AlertText, Button, ButtonText, Heading } from "ui";
 
 export default function Home() {
   return (
@@ -15,18 +16,44 @@ export default function Home() {
           <p className="text-lg text-gray-600 mb-6">
             Cross-platform template with shared UI components
           </p>
-          
+
+          <Heading>This is a heading</Heading>
+          <Heading size="4xl">This is a heading</Heading>
+
+          <Alert action="error" variant="solid">
+            <AlertText>This is a warning text</AlertText>
+          </Alert>
+
+          <Button className="px-20 bg-green-500">
+            <ButtonText>Hello</ButtonText>
+          </Button>
+
           {/* Social Links */}
           <div className="flex justify-center items-center gap-4 text-sm text-gray-500">
-            <Link href="https://github.com/gurselcakar/universal-react-monorepo" target="_blank" rel="noopener" className="hover:text-blue-600 transition-colors">
+            <Link
+              href="https://github.com/gurselcakar/universal-react-monorepo"
+              target="_blank"
+              rel="noopener"
+              className="hover:text-blue-600 transition-colors"
+            >
               ⭐ Star on GitHub
             </Link>
             <span>•</span>
-            <Link href="https://gurselcakar/writing/monorepo-guide" target="_blank" rel="noopener" className="hover:text-blue-600 transition-colors">
+            <Link
+              href="https://gurselcakar/writing/monorepo-guide"
+              target="_blank"
+              rel="noopener"
+              className="hover:text-blue-600 transition-colors"
+            >
               📝 Read the guide
             </Link>
             <span>•</span>
-            <Link href="https://twitter.com/gurselcakar" target="_blank" rel="noopener" className="hover:text-blue-600 transition-colors">
+            <Link
+              href="https://twitter.com/gurselcakar"
+              target="_blank"
+              rel="noopener"
+              className="hover:text-blue-600 transition-colors"
+            >
               🐦 Follow updates
             </Link>
           </div>
@@ -35,7 +62,6 @@ export default function Home() {
 
       {/* Main Content */}
       <main className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
-        
         {/* Tech Stack */}
         <section className="mb-12">
           <h2 className="text-xl font-bold text-gray-900 mb-6 text-center">
@@ -99,7 +125,7 @@ export default function Home() {
             <h2 className="text-xl font-bold text-gray-900 mb-4 text-center">
               What&apos;s Included
             </h2>
-            
+
             <div className="grid sm:grid-cols-2 gap-3 text-sm">
               <div className="flex items-center gap-2">
                 <span className="text-green-600">✓</span>
@@ -135,7 +161,7 @@ export default function Home() {
             <h2 className="text-xl font-bold text-gray-900 mb-4 text-center">
               Quick Start
             </h2>
-            
+
             <div className="bg-gray-900 text-green-400 p-4 rounded font-mono text-sm mb-3">
               <div>pnpm install</div>
               <div>pnpm dev</div>
@@ -150,13 +176,11 @@ export default function Home() {
         {/* Demo */}
         <section className="text-center">
           <div className="bg-white rounded-lg shadow-sm p-6 border border-gray-100">
-            <h2 className="text-xl font-bold text-gray-900 mb-3">
-              Demo
-            </h2>
+            <h2 className="text-xl font-bold text-gray-900 mb-3">Demo</h2>
             <p className="text-gray-600 mb-6 text-sm">
               Shared components working across platforms
             </p>
-            
+
             <Link
               href="/nativewind"
               className="bg-blue-600 hover:bg-blue-700 transition-colors text-white rounded-lg px-6 py-2 font-medium inline-flex items-center gap-2 text-sm"

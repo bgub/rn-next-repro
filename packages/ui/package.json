@@ -11,8 +11,6 @@
   "devDependencies": {
     "@types/react": "^19",
     "eslint": "^9",
-    "eslint-config-expo": "~9.2.0",
-    "expo": "~54.0.12",
     "nativewind": "^4.2.1",
     "typescript": "^5"
   },

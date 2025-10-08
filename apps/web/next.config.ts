@@ -1,25 +1,49 @@
-import type { NextConfig } from 'next'
- 
+import { withGluestackUI } from "@gluestack/ui-next-adapter";
+import type { NextConfig } from "next";
+
 const nextConfig: NextConfig = {
   transpilePackages: [
-    'react-native',
-    'react-native-web',
-    'react-native-css-interop',
-    'nativewind',
+    "nativewind",
+    "@gluestack-ui/core",
+    "@gluestack-ui/nativewind-utils",
+    "@gluestack-ui/utils",
+    "ui",
+    "react-native-css-interop",
+    "react-native-reanimated",
   ],
+  turbopack: {
+    resolveAlias: {
+      "react-native": "react-native-web",
+    },
+    resolveExtensions: [
+      ".web.js",
+      ".web.jsx",
+      ".web.ts",
+      ".web.tsx",
+      ".mdx",
+      ".tsx",
+      ".ts",
+      ".jsx",
+      ".js",
+      ".mjs",
+      ".json",
+    ],
+  },
   webpack: (config) => {
     config.resolve.alias = {
       ...(config.resolve.alias || {}),
-      'react-native$': 'react-native-web',
+      // Transform all direct `react-native` imports to `react-native-web`
+      "react-native$": "react-native-web",
     };
     config.resolve.extensions = [
-      '.web.ts',
-      '.web.tsx',
-      '.web.js',
+      ".web.js",
+      ".web.jsx",
+      ".web.ts",
+      ".web.tsx",
       ...config.resolve.extensions,
     ];
     return config;
-  }
-}
- 
-export default nextConfig
+  },
+};
+
+export default withGluestackUI(nextConfig);

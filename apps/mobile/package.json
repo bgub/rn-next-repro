@@ -32,7 +32,6 @@
     "install": "^0.13.0",
     "lucide-react-native": "^0.545.0",
     "nativewind": "^4.2.1",
-    "pnpm": "^10.18.1",
     "react": "^19",
     "react-dom": "^19",
     "react-native": "0.81.4",

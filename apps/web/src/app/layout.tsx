@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { GluestackUIProvider } from "ui";
+import StyledJsxRegistry from "./registry";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -24,8 +26,17 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
-        {children}
+      <body
+        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        style={{ flex: 1 }}
+      >
+        <StyledJsxRegistry>
+          <GluestackUIProvider>
+            <div className="h-screen w-screen overflow-hidden overflow-y-scroll">
+              {children}
+            </div>
+          </GluestackUIProvider>
+        </StyledJsxRegistry>
       </body>
     </html>
   );
