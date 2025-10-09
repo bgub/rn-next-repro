@@ -8,7 +8,7 @@ It is based on the fantastic react-native starter template: https://github.com/g
 > - **Tailwind CSS v3** - Utility-first CSS framework
 > - **NativeWind v4** - Tailwind CSS for React Native
 > - **Expo SDK 54** - React Native development platform
->
+> - **gluestack-v3** - Crossplatform, Copy & Paste Shadcn style like UI primitives library 
 
 ## 🚀 Features
 
