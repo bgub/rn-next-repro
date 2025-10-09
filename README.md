@@ -1,7 +1,7 @@
 # React Native Monorepo Template
 
-A clean, minimal template for building cross-platform applications with shared UI components.
-
+A clean, minimal template for building cross-platform applications with shared UI components powered by gluestack-v3.
+It is based on the fantastic react-native starter template: https://github.com/gurselcakar/universal-react-monorepo.git
 ## 📋 Current Versions & Updates
 
 > **Note**: This template currently uses:
@@ -9,13 +9,12 @@ A clean, minimal template for building cross-platform applications with shared U
 > - **NativeWind v4** - Tailwind CSS for React Native
 > - **Expo SDK 53** - React Native development platform
 >
-> With the upcoming release of **Expo SDK 54**, **NativeWind v5**, and **Tailwind CSS v4**, this template will be updated to support the latest versions and features.
 
 ## 🚀 Features
 
 - **🔄 Cross-Platform**: Share components between web and mobile
 - **📦 Monorepo**: Turborepo with pnpm workspaces
-- **🎨 Consistent Styling**: NativeWind (Tailwind for React Native)
+- **🎨 Consistent Styling**: Using gluestack-v3 components with NativeWind (Tailwind for React Native)
 - **⚡ Fast Development**: Hot reload on all platforms
 - **📱 Modern Stack**: Next.js 15, Expo, React 19, TypeScript
 - **🏗️ Clean Architecture**: Minimal, extensible, production-ready
@@ -30,15 +29,16 @@ A clean, minimal template for building cross-platform applications with shared U
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose | Version |
-|------------|---------|---------|
-| **Turborepo** | Monorepo build system | Latest |
-| **Next.js** | React framework for web | 15.x |
-| **Expo** | React Native platform | 53.x |
-| **React** | UI library | 19.0 |
-| **NativeWind** | Cross-platform styling | 4.x |
-| **TypeScript** | Type safety | 5.x |
-| **pnpm** | Package manager | 10.x |
+| Technology       | Purpose                      | Version |
+|------------------|------------------------------|---------|
+| **Turborepo**    | Monorepo build system        | Latest  |
+| **Next.js**      | React framework for web      | 15.x    |
+| **Expo**         | React Native platform        | 53.x    |
+| **React**        | UI library                   | 19.0    |
+| **NativeWind**   | Cross-platform styling       | 4.x     |
+| **gluestack-v3** | Cross-platform UI primitives | 3.x     |
+| **TypeScript**   | Type safety                  | 5.x     |
+| **pnpm**         | Package manager              | 10.x    |
 
 ## 📁 Project Structure
 
@@ -48,7 +48,7 @@ universal-react-monorepo/
 │   ├── mobile/          # Expo React Native app
 │   └── web/             # Next.js web app
 ├── packages/
-│   └── ui/              # Shared component library
+│   └── ui/              # Shared component library based on gluestack-v3
 ├── CLAUDE.md            # AI assistant guidance
 ├── turbo.json           # Turborepo configuration
 └── package.json         # Root dependencies & scripts
@@ -67,8 +67,8 @@ universal-react-monorepo/
 
 ```bash
 # Clone the repository
-git clone https://github.com/gurselcakar/universal-react-monorepo.git
-cd universal-react-monorepo
+git clone https://github.com/xLucaH/react-native-starter.git
+cd react-native-starter
 
 # Install dependencies
 pnpm install
@@ -105,46 +105,17 @@ pnpm start     # Production server
 
 ### Cross-Platform Components
 
-Components in `packages/ui/` use React Native primitives with NativeWind styling:
+Components in `packages/ui/` use gluestack-v3 with NativeWind styling:
 
 ```tsx
 // Shared Button component with tailwind-variants
-import { tv } from 'tailwind-variants';
+import { Button, ButtonText } from 'ui';
 
-const buttonVariants = tv({
-  slots: {
-    button: 'px-6 py-3 rounded-lg active:opacity-80',
-    text: 'text-center font-semibold',
-  },
-  variants: {
-    variant: {
-      primary: { button: 'bg-blue-600', text: 'text-white' },
-      secondary: { button: 'bg-gray-200', text: 'text-gray-900' },
-    },
-  },
-});
-
-export function Button({ title, onPress, variant = 'primary' }) {
-  const { button, text } = buttonVariants({ variant });
+export function MyComponent() {
   return (
-    <Pressable onPress={onPress} className={button()}>
-      <Text className={text()}>{title}</Text>
-    </Pressable>
-  );
-}
-```
-
-### Web Integration
-
-Next.js uses React Native Web to render components as HTML:
-
-```tsx
-// In web app - mixing React and React Native
-export default function Page() {
-  return (
-    <div className="container">          {/* HTML element */}
-      <Button title="Shared Component" /> {/* React Native component */}
-    </div>
+    <Button>
+      <ButtonText>This is a Button</ButtonText>
+    </Button>
   );
 }
 ```
@@ -207,6 +178,7 @@ eas build --platform android
 ### Styling & UI
 - **[Tailwind CSS v3](https://tailwindcss.com/docs)** - Utility-first CSS framework
 - **[NativeWind](https://www.nativewind.dev/)** - Tailwind CSS for React Native
+- **[gluestack](https://www.nativewind.dev/)** - Cross-Platform Copy-paste UI components library
 - **[React Native Web](https://necolas.github.io/react-native-web/)** - RN components for web
 
 ### Development Tools
@@ -232,10 +204,9 @@ This project is licensed under the MIT License.
 
 ## 🔗 Links
 
-- [⭐ Star on GitHub](https://github.com/gurselcakar/universal-react-monorepo)
-- [📝 Read the guide](https://gurselcakar.dev/writing/monorepo-guide)
-- [🐦 Follow updates](https://twitter.com/gurselcakar)
+- [⭐ Star on GitHub](https://github.com/xLucaH/react-native-starter)
+- [📝 Original Template](https://github.com/gurselcakar/universal-react-monorepo)
 
 ---
 
-**Built with Turborepo • Next.js • Expo • NativeWind**
+**Built with Turborepo • Next.js • Expo • NativeWind • gluestack**

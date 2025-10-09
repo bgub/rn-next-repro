@@ -4,35 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="69bfded5-67b5-48c4-8eae-738070ad33e4" name="Changes" comment="chore: styling works but import of cssInterop causing issues">
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/card/index.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/card/index.web.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/card/styles.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/center/index.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/center/index.web.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/center/styles.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/hstack/index.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/hstack/index.web.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/hstack/styles.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/text/index.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/text/index.web.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/text/styles.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/vstack/index.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/vstack/index.web.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/vstack/styles.tsx" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pnpm-lock.yaml" afterDir="false" />
+    <list default="true" id="69bfded5-67b5-48c4-8eae-738070ad33e4" name="Changes" comment="chore: converted landing screens to cross-platform as example using gluestack&#10;refactor: removed unused components &amp; code">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/mobile/src/app/(tabs)/(home)/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/apps/mobile/src/app/(tabs)/(home)/index.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/mobile/src/app/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/apps/mobile/src/app/_layout.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/web/src/app/nativewind/page.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/web/src/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/apps/web/src/app/page.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/ui/components/ui/gluestack-ui-provider/config.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/ui/components/ui/gluestack-ui-provider/index.next15.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/ui/components/ui/gluestack-ui-provider/index.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/ui/components/ui/gluestack-ui-provider/index.web.tsx" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/ui/components/ui/gluestack-ui-provider/script.ts" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/ui/gluestack-ui.config.json" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/ui/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -181,7 +155,15 @@
       <option name="project" value="LOCAL" />
       <updated>1759934056231</updated>
     </task>
-    <option name="localTasksCounter" value="7" />
+    <task id="LOCAL-00007" summary="chore: converted landing screens to cross-platform as example using gluestack&#10;refactor: removed unused components &amp; code">
+      <option name="closed" value="true" />
+      <created>1760010845121</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1760010845121</updated>
+    </task>
+    <option name="localTasksCounter" value="8" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -261,6 +243,7 @@
     <MESSAGE value="chore: added alert-dialog to test compatibility with @legend/motion library&#10;build: globalized react version management to top level package.json" />
     <MESSAGE value="chore: trying to get nextjs work with gluestack (import works but no stying on buttons)" />
     <MESSAGE value="chore: styling works but import of cssInterop causing issues" />
-    <option name="LAST_COMMIT_MESSAGE" value="chore: styling works but import of cssInterop causing issues" />
+    <MESSAGE value="chore: converted landing screens to cross-platform as example using gluestack&#10;refactor: removed unused components &amp; code" />
+    <option name="LAST_COMMIT_MESSAGE" value="chore: converted landing screens to cross-platform as example using gluestack&#10;refactor: removed unused components &amp; code" />
   </component>
 </project>
