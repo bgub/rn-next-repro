@@ -1,156 +1,221 @@
-import { Text, View, ScrollView, Pressable } from "react-native";
+import { ScrollView } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
-import { Link } from "expo-router";
+import { Box, Center, Heading, Text, HStack, VStack } from "ui";
 
 export default function Home() {
   return (
-    <SafeAreaView className="flex-1 bg-gray-50" edges={['top', 'left', 'right']}>
+    <SafeAreaView
+      className="flex-1 bg-gray-50"
+      edges={["top", "left", "right"]}
+    >
       <ScrollView
-        className="flex-1 px-4"
+        className="flex-1 "
         showsVerticalScrollIndicator={false}
-        contentContainerClassName="py-6"
+        contentContainerClassName="pt-6"
       >
-        {/* Hero Section */}
-        <View className="items-center mb-8">
-          <View className="w-16 h-16 bg-blue-600 rounded-2xl items-center justify-center mb-4">
-            <Text className="text-2xl">🚀</Text>
-          </View>
-          <Text className="text-3xl font-bold text-gray-900 text-center mb-3">
-            React Native Monorepo
-          </Text>
-          <Text className="text-lg text-gray-600 text-center px-4 mb-6">
-            Cross-platform template with shared UI components
-          </Text>
+        {/* Header */}
+        <Box className="bg-white shadow-sm">
+          <VStack className="max-w-3xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-12 text-center">
+            <Box className="w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center mx-auto mb-4">
+              <Text size="xl">🚀</Text>
+            </Box>
+            <Heading
+              size="3xl"
+              className="font-bold text-gray-900 text-center mb-3"
+            >
+              React Native Monorepo
+            </Heading>
+            <Text className="text-lg text-center text-gray-600 mb-6">
+              Cross-platform template with shared UI components using
+              GlueStack-v3
+            </Text>
 
-          {/* Social Links */}
-          <View className="flex-row items-center gap-3 px-4">
-            <Text className="text-xs text-gray-500">⭐ Star repo</Text>
-            <Text className="text-xs text-gray-400">•</Text>
-            <Text className="text-xs text-gray-500">📝 Read guide</Text>
-            <Text className="text-xs text-gray-400">•</Text>
-            <Text className="text-xs text-gray-500">🐦 Follow</Text>
-          </View>
-        </View>
-
-
-        {/* Tech Stack */}
-        <View className="mb-8">
-          <Text className="text-xl font-semibold text-gray-900 mb-4 text-center">
-            Tech Stack
-          </Text>
-          <View className="gap-3">
-              <View className="flex-row items-center gap-3">
-                <View className="w-10 h-10 bg-blue-600 rounded-lg items-center justify-center">
-                  <Text className="text-white text-lg">📱</Text>
-                </View>
-                <View className="flex-1">
-                  <Text className="text-base font-medium text-gray-900">Expo</Text>
-                  <Text className="text-sm text-gray-600">React Native</Text>
-                </View>
-              </View>
-
-              <View className="flex-row items-center gap-3">
-                <View className="w-10 h-10 bg-black rounded-lg items-center justify-center">
-                  <Text className="text-white text-sm font-bold">N</Text>
-                </View>
-                <View className="flex-1">
-                  <Text className="text-base font-medium text-gray-900">Next.js 15</Text>
-                  <Text className="text-sm text-gray-600">React framework</Text>
-                </View>
-              </View>
-
-              <View className="flex-row items-center gap-3">
-                <View className="w-10 h-10 bg-cyan-500 rounded-lg items-center justify-center">
-                  <Text className="text-white text-lg">🎨</Text>
-                </View>
-                <View className="flex-1">
-                  <Text className="text-base font-medium text-gray-900">Tailwind v3</Text>
-                  <Text className="text-sm text-gray-600">NativeWind</Text>
-                </View>
-              </View>
-
-              <View className="flex-row items-center gap-3">
-                <View className="w-10 h-10 bg-red-500 rounded-lg items-center justify-center">
-                  <Text className="text-white text-sm font-bold">T</Text>
-                </View>
-                <View className="flex-1">
-                  <Text className="text-base font-medium text-gray-900">Turborepo</Text>
-                  <Text className="text-sm text-gray-600">Monorepo</Text>
-                </View>
-              </View>
-          </View>
-        </View>
-
-        {/* What's Included */}
-        <View className="mb-8">
-          <Text className="text-xl font-semibold text-gray-900 mb-4 text-center">
-            What&apos;s Included
-          </Text>
-            <View className="gap-3">
-              <View className="flex-row items-center gap-3">
-                <Text className="text-green-600 text-sm">✓</Text>
-                <Text className="text-gray-700 flex-1">Shared UI package</Text>
-              </View>
-              <View className="flex-row items-center gap-3">
-                <Text className="text-green-600 text-sm">✓</Text>
-                <Text className="text-gray-700 flex-1">TypeScript setup</Text>
-              </View>
-              <View className="flex-row items-center gap-3">
-                <Text className="text-green-600 text-sm">✓</Text>
-                <Text className="text-gray-700 flex-1">Cross-platform styling</Text>
-              </View>
-              <View className="flex-row items-center gap-3">
-                <Text className="text-green-600 text-sm">✓</Text>
-                <Text className="text-gray-700 flex-1">Development scripts</Text>
-              </View>
-              <View className="flex-row items-center gap-3">
-                <Text className="text-green-600 text-sm">✓</Text>
-                <Text className="text-gray-700 flex-1">Build configuration</Text>
-              </View>
-              <View className="flex-row items-center gap-3">
-                <Text className="text-green-600 text-sm">✓</Text>
-                <Text className="text-gray-700 flex-1">Clean architecture</Text>
-              </View>
-            </View>
-        </View>
-
-        {/* Quick Start */}
-        <View className="mb-8">
-            <View className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-4">
-              <Text className="text-lg font-semibold text-gray-900 mb-3 text-center">
-                Quick Start
+            <VStack className="gap-2">
+              <Text size="sm" className="text-gray-500 text-center">
+                Based on universal-react-monorepo from gurselcakar
               </Text>
-              <View className="bg-gray-900 rounded p-3 mb-3">
-                <Text className="text-green-400 font-mono text-sm">pnpm install</Text>
-                <Text className="text-green-400 font-mono text-sm">pnpm dev</Text>
-              </View>
-              <Text className="text-sm text-gray-600 text-center">
+              <Text size="sm" className="text-gray-500 text-center">
+                Extended and optimized for gluestack-v3 by xLucaH(me) :)
+              </Text>
+            </VStack>
+          </VStack>
+        </Box>
+
+        {/* Main Content */}
+        <Box className="max-w-3xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8">
+          {/* Tech Stack */}
+          <Box className="mb-12">
+            <Heading
+              size="lg"
+              className="font-bold text-gray-900 mb-4 text-center"
+            >
+              Tech Stack
+            </Heading>
+
+            <Box className="grid sm:grid-cols-2 gap-4">
+              <Box className="bg-white rounded-lg shadow-sm p-4 border border-gray-100">
+                <HStack className="items-center gap-3">
+                  <Box className="w-10 h-10 bg-blue-600 rounded-lg flex items-center justify-center text-white">
+                    <Text size="lg">📱</Text>
+                  </Box>
+                  <VStack>
+                    <Heading size="md" className="text-gray-900">
+                      Expo
+                    </Heading>
+                    <Text className="text-sm text-gray-600">React Native</Text>
+                  </VStack>
+                </HStack>
+              </Box>
+
+              <Box className="bg-white rounded-lg shadow-sm p-4 border border-gray-100">
+                <HStack className="items-center gap-3">
+                  <Box className="w-10 h-10 bg-black rounded-lg flex items-center justify-center">
+                    <Text size="lg" className="text-white">
+                      N
+                    </Text>
+                  </Box>
+                  <VStack>
+                    <Heading size="md" className="text-gray-900">
+                      Next.js 15
+                    </Heading>
+                    <Text className="text-sm text-gray-600">
+                      React Web framework
+                    </Text>
+                  </VStack>
+                </HStack>
+              </Box>
+            </Box>
+
+            <Box className="grid sm:grid-cols-2 gap-4">
+              <Box className="bg-white rounded-lg shadow-sm p-4 border border-gray-100">
+                <HStack className="items-center gap-3">
+                  <Box className="w-10 h-10 bg-cyan-500 rounded-lg flex items-center justify-center">
+                    <Text size="lg" className="text-white">
+                      🎨
+                    </Text>
+                  </Box>
+                  <VStack>
+                    <Heading size="md" className="text-gray-900">
+                      Tailwind v3
+                    </Heading>
+                    <Text className="text-sm text-gray-600">NativeWind</Text>
+                  </VStack>
+                </HStack>
+              </Box>
+
+              <Box className="bg-white rounded-lg shadow-sm p-4 border border-gray-100">
+                <HStack className="items-center gap-3">
+                  <Box className="w-10 h-10 bg-red-500 rounded-lg flex items-center justify-center">
+                    <Text className="text-white text-lg font-bold">T</Text>
+                  </Box>
+                  <VStack>
+                    <Heading size="md" className="font-semibold text-gray-900">
+                      Turborepo
+                    </Heading>
+                    <Text size="sm" className="text-gray-600">
+                      Monorepo
+                    </Text>
+                  </VStack>
+                </HStack>
+              </Box>
+            </Box>
+          </Box>
+
+          {/* What's Included */}
+          <VStack className="mb-12">
+            <VStack className="bg-white rounded-lg shadow-sm p-6 border border-gray-100">
+              <Heading size="lg" className="text-gray-900 mb-4 text-center">
+                What&apos;s Included
+              </Heading>
+              <Box className="flex flex-col gap-1 sm:flex-row sm:gap-3">
+                <VStack className="w-full gap-1">
+                  <HStack className="items-center gap-2">
+                    <Text className="text-green-600">✓</Text>
+                    <Text size="sm" className="text-gray-700">
+                      Shared GlueStack-v3 UI package
+                    </Text>
+                  </HStack>
+                  <HStack className="items-center gap-2">
+                    <Text size="sm" className="text-green-600">
+                      ✓
+                    </Text>
+                    <Text size="sm" className="text-gray-700">
+                      TypeScript setup
+                    </Text>
+                  </HStack>
+                  <HStack className="items-center gap-2">
+                    <Text size="sm" className="text-green-600">
+                      ✓
+                    </Text>
+                    <Text size="sm" className="text-gray-700">
+                      Cross-platform styling
+                    </Text>
+                  </HStack>
+                </VStack>
+                <VStack className="w-full gap-1">
+                  <HStack className="items-center gap-2">
+                    <Text size="sm" className="text-green-600">
+                      ✓
+                    </Text>
+                    <Text size="sm" className="text-gray-700">
+                      Development scripts
+                    </Text>
+                  </HStack>
+                  <HStack className="items-center gap-2">
+                    <Text size="sm" className="text-green-600">
+                      ✓
+                    </Text>
+                    <Text size="sm" className="text-gray-700">
+                      Build configuration
+                    </Text>
+                  </HStack>
+                  <HStack className="items-center gap-2">
+                    <Text size="sm" className="text-green-600">
+                      ✓
+                    </Text>
+                    <Text size="sm" className="text-gray-700">
+                      Clean architecture
+                    </Text>
+                  </HStack>
+                </VStack>
+              </Box>
+            </VStack>
+          </VStack>
+
+          {/* Getting Started */}
+          <Box className="mb-12">
+            <VStack className="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg p-6">
+              <Heading
+                size="lg"
+                className="font-bold text-gray-900 mb-4 text-center"
+              >
+                Quick Start
+              </Heading>
+
+              <Box className="bg-gray-900 p-4 rounded mb-3">
+                <Text size="sm" className="text-green-400 font-mono">
+                  pnpm install
+                </Text>
+                <Text size="sm" className="text-green-400 font-mono">
+                  pnpm dev
+                </Text>
+              </Box>
+
+              <Text size="sm" className="text-gray-600 text-center">
                 Starts both web and mobile apps with hot reload
               </Text>
-            </View>
-        </View>
+            </VStack>
+          </Box>
+        </Box>
 
-        {/* Demo */}
-        <View className="items-center">
-            <View className="items-center p-2">
-              <Text className="text-lg font-semibold text-gray-900 mb-2 text-center">
-                Demo
-              </Text>
-              <Text className="text-sm text-gray-600 text-center mb-4">
-                Shared components working across platforms
-              </Text>
-
-              <Link href="/(tabs)/demo" asChild>
-                <Pressable className="bg-blue-600 px-6 py-2 rounded-lg active:opacity-80">
-                  <View className="flex-row items-center gap-2">
-                    <Text className="text-white text-sm">🎨</Text>
-                    <Text className="text-white font-medium text-sm">View Components</Text>
-                    <Text className="text-white text-sm">→</Text>
-                  </View>
-                </Pressable>
-              </Link>
-            </View>
-        </View>
+        {/* Footer */}
+        <Center className="bg-white border-t border-gray-200 mt-12">
+          <Box className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+            <Text size="sm" className="text-gray-600 text-center">
+              Built with Turborepo • Next.js • Expo • NativeWind
+            </Text>
+          </Box>
+        </Center>
       </ScrollView>
     </SafeAreaView>
   );

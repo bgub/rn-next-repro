@@ -5,7 +5,7 @@ import { GluestackUIProvider } from "ui";
 
 export default function RootLayout() {
   return (
-    <GluestackUIProvider mode="dark">
+    <GluestackUIProvider mode="light">
       <SafeAreaProvider>
         <Stack>
           <Stack.Screen name="(tabs)" options={{ headerShown: false }} />

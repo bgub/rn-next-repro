@@ -5,20 +5,33 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="69bfded5-67b5-48c4-8eae-738070ad33e4" name="Changes" comment="chore: styling works but import of cssInterop causing issues">
-      <change afterPath="$PROJECT_DIR$/packages/ui/src/icon/index.web.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/card/index.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/card/index.web.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/card/styles.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/center/index.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/center/index.web.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/center/styles.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/hstack/index.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/hstack/index.web.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/hstack/styles.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/text/index.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/text/index.web.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/text/styles.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/vstack/index.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/vstack/index.web.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/vstack/styles.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pnpm-lock.yaml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/mobile/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/apps/mobile/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/apps/mobile/src/app/(tabs)/(home)/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/apps/mobile/src/app/(tabs)/(home)/index.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/apps/mobile/src/app/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/apps/mobile/src/app/_layout.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/mobile/tailwind.config.js" beforeDir="false" afterPath="$PROJECT_DIR$/apps/mobile/tailwind.config.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/web/next.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/apps/web/next.config.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/web/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/apps/web/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/apps/web/src/app/nativewind/page.tsx" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/apps/web/src/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/apps/web/src/app/page.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/ui/components/icon/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/icon/index.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/ui/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/ui/src/alert-dialog/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/alert-dialog/index.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/config.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/components/ui/gluestack-ui-provider/config.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/components/ui/gluestack-ui-provider/index.next15.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/components/ui/gluestack-ui-provider/index.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/components/ui/gluestack-ui-provider/index.web.tsx" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/components/ui/gluestack-ui-provider/script.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/gluestack-ui.config.json" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/packages/ui/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/index.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -34,6 +47,18 @@
     </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "xLucaH"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/xLucaH/react-native-starter.git",
+    "accountId": "e06309c2-9afd-401a-90c6-c2c5adcfccf9"
+  }
+}]]></component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0
 }</component>
@@ -45,24 +70,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feat/starter&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/t/packages/ui/src/icon&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;prettierjs.PrettierConfiguration.Package&quot;: &quot;C:\\t\\node_modules\\prettier&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;settings.javascript.prettier&quot;,
-    &quot;ts.external.directory.path&quot;: &quot;C:\\t\\node_modules\\typescript\\lib&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/vu_lenovo/WebstormProjects/react-native-starter/packages/ui/src",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "prettierjs.PrettierConfiguration.Package": "C:\\t\\node_modules\\prettier",
+    "settings.editor.selected.configurable": "settings.javascript.prettier",
+    "ts.external.directory.path": "C:\\Users\\vu_lenovo\\WebstormProjects\\react-native-starter\\node_modules\\typescript\\lib",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="ReactDesignerToolWindowState">
     <option name="myId2Visible">
       <map>
@@ -74,6 +99,7 @@
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\vu_lenovo\WebstormProjects\react-native-starter\packages\ui\src" />
       <recent name="C:\t\packages\ui\src\icon" />
       <recent name="C:\t\apps\web" />
       <recent name="C:\t\packages\ui\src\gluestack-provider" />
@@ -218,6 +244,11 @@
               </option>
               <option name="SHOW_ONLY_AFFECTED_CHANGES" value="true" />
             </State>
+          </value>
+        </entry>
+        <entry key="MAIN">
+          <value>
+            <State />
           </value>
         </entry>
       </map>
