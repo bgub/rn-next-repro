@@ -1,8 +1,28 @@
+"use client";
+
 import { AlertCircleIcon } from "lucide-react-native";
 import Link from "next/link";
-import { Alert, AlertIcon, AlertText, Button, ButtonText, Heading } from "ui";
+import {
+  Alert,
+  AlertDialog,
+  AlertDialogBackdrop,
+  AlertDialogBody,
+  AlertDialogContent,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertIcon,
+  AlertText,
+  Button,
+  ButtonText,
+  Heading,
+  Text,
+} from "ui";
+import { useState } from "react";
 
 export default function Home() {
+  const [showAlertDialog, setShowAlertDialog] = useState(false);
+  const handleClose = () => setShowAlertDialog(false);
+
   return (
     <div className="min-h-screen bg-gradient-to-br from-gray-50 to-blue-50">
       {/* Header */}
@@ -22,13 +42,46 @@ export default function Home() {
           <Heading size="4xl">This is a heading</Heading>
 
           <Alert action="error" variant="solid">
-            <AlertCircleIcon />
+            <AlertIcon as={AlertCircleIcon} />
             <AlertText>This is a warning text</AlertText>
           </Alert>
 
-          <Button className="px-20 ">
-            <ButtonText>Hello</ButtonText>
+          <Button className="px-20" onPress={() => setShowAlertDialog(true)}>
+            <ButtonText>Dialog</ButtonText>
           </Button>
+
+          <AlertDialog isOpen={showAlertDialog} onClose={handleClose} size="md">
+            <AlertDialogBackdrop />
+            <AlertDialogContent>
+              <AlertDialogHeader>
+                <Heading
+                  className="text-typography-950 font-semibold"
+                  size="md"
+                >
+                  Are you sure you want to delete this post?
+                </Heading>
+              </AlertDialogHeader>
+              <AlertDialogBody className="mt-3 mb-4">
+                <Text>
+                  Deleting the post will remove it permanently and cannot be
+                  undone. Please confirm if you want to proceed.
+                </Text>
+              </AlertDialogBody>
+              <AlertDialogFooter className="">
+                <Button
+                  variant="outline"
+                  action="secondary"
+                  onPress={handleClose}
+                  size="sm"
+                >
+                  <ButtonText>Cancel</ButtonText>
+                </Button>
+                <Button size="sm" onPress={handleClose}>
+                  <ButtonText>Delete</ButtonText>
+                </Button>
+              </AlertDialogFooter>
+            </AlertDialogContent>
+          </AlertDialog>
 
           {/* Social Links */}
           <div className="flex justify-center items-center gap-4 text-sm text-gray-500">

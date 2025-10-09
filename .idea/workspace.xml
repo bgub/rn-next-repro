@@ -4,16 +4,22 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="69bfded5-67b5-48c4-8eae-738070ad33e4" name="Changes" comment="chore: trying to get nextjs work with gluestack (import works but no stying on buttons)">
-      <change afterPath="$PROJECT_DIR$/apps/web/nativewind-env.d.ts" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/packages/ui/components/icon/index.tsx" afterDir="false" />
+    <list default="true" id="69bfded5-67b5-48c4-8eae-738070ad33e4" name="Changes" comment="chore: styling works but import of cssInterop causing issues">
+      <change afterPath="$PROJECT_DIR$/packages/ui/src/icon/index.web.tsx" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.npmrc" beforeDir="false" afterPath="$PROJECT_DIR$/.npmrc" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/apps/mobile/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/apps/mobile/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/apps/mobile/src/app/_layout.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/apps/mobile/src/app/_layout.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/apps/mobile/tailwind.config.js" beforeDir="false" afterPath="$PROJECT_DIR$/apps/mobile/tailwind.config.js" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/apps/web/next.config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/apps/web/next.config.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/apps/web/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/apps/web/package.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/apps/web/src/app/page.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/apps/web/src/app/page.tsx" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/web/tailwind.config.js" beforeDir="false" afterPath="$PROJECT_DIR$/apps/web/tailwind.config.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/apps/web/tsconfig.json" beforeDir="false" afterPath="$PROJECT_DIR$/apps/web/tsconfig.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/components/icon/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/icon/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/src/alert-dialog/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/alert-dialog/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/config.ts" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/config.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/index.tsx" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/gluestack-provider/index.tsx" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/packages/ui/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/packages/ui/src/index.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,24 +45,24 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "git-widget-placeholder": "feat/starter",
-    "ignore.virus.scanning.warn.message": "true",
-    "last_opened_file_path": "C:/t/apps/web",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "prettierjs.PrettierConfiguration.Package": "C:\\t\\node_modules\\prettier",
-    "settings.editor.selected.configurable": "settings.javascript.prettier",
-    "ts.external.directory.path": "C:\\t\\node_modules\\typescript\\lib",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feat/starter&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/t/packages/ui/src/icon&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;prettierjs.PrettierConfiguration.Package&quot;: &quot;C:\\t\\node_modules\\prettier&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;settings.javascript.prettier&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\t\\node_modules\\typescript\\lib&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="ReactDesignerToolWindowState">
     <option name="myId2Visible">
       <map>
@@ -68,13 +74,14 @@
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\t\packages\ui\src\icon" />
       <recent name="C:\t\apps\web" />
       <recent name="C:\t\packages\ui\src\gluestack-provider" />
       <recent name="C:\t" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\t\packages\ui\components" />
       <recent name="C:\t\packages\ui\src" />
+      <recent name="C:\t\packages\ui\components" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -97,7 +104,8 @@
       <workItem from="1759908930664" duration="56000" />
       <workItem from="1759908992648" duration="72000" />
       <workItem from="1759909077575" duration="1140000" />
-      <workItem from="1759910369532" duration="20856000" />
+      <workItem from="1759910369532" duration="25069000" />
+      <workItem from="1759938436857" duration="3579000" />
     </task>
     <task id="LOCAL-00001" summary="chore: init working web &amp; native solution">
       <option name="closed" value="true" />
@@ -139,11 +147,81 @@
       <option name="project" value="LOCAL" />
       <updated>1759931240974</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="chore: styling works but import of cssInterop causing issues">
+      <option name="closed" value="true" />
+      <created>1759934056231</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1759934056231</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="OPEN_GENERIC_TABS">
+      <map>
+        <entry key="98583923-09b1-4bc6-adef-78d8c49f00d8" value="TOOL_WINDOW" />
+        <entry key="10682d72-75bf-4e6c-a643-c322d20b6b23" value="TOOL_WINDOW" />
+      </map>
+    </option>
+    <option name="TAB_STATES">
+      <map>
+        <entry key="10682d72-75bf-4e6c-a643-c322d20b6b23">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="HEAD" />
+                      </list>
+                    </value>
+                  </entry>
+                  <entry key="structure">
+                    <value>
+                      <list>
+                        <option value="dir:C:/t/packages/ui" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+              <option name="SHOW_ONLY_AFFECTED_CHANGES" value="true" />
+            </State>
+          </value>
+        </entry>
+        <entry key="98583923-09b1-4bc6-adef-78d8c49f00d8">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="HEAD" />
+                      </list>
+                    </value>
+                  </entry>
+                  <entry key="structure">
+                    <value>
+                      <list>
+                        <option value="dir:C:/t/apps/mobile" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+              <option name="SHOW_ONLY_AFFECTED_CHANGES" value="true" />
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="chore: init working web &amp; native solution" />
@@ -151,6 +229,7 @@
     <MESSAGE value="chore: added more gluestack-components for testing integration" />
     <MESSAGE value="chore: added alert-dialog to test compatibility with @legend/motion library&#10;build: globalized react version management to top level package.json" />
     <MESSAGE value="chore: trying to get nextjs work with gluestack (import works but no stying on buttons)" />
-    <option name="LAST_COMMIT_MESSAGE" value="chore: trying to get nextjs work with gluestack (import works but no stying on buttons)" />
+    <MESSAGE value="chore: styling works but import of cssInterop causing issues" />
+    <option name="LAST_COMMIT_MESSAGE" value="chore: styling works but import of cssInterop causing issues" />
   </component>
 </project>

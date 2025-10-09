@@ -166,11 +166,11 @@ const AlertDialogContent = React.forwardRef<
       transition={{
         type: "spring",
         damping: 20,
-        stiffness: 500,
-        mass: 0.6,
+        stiffness: 400,
+        mass: 0.3,
         opacity: {
           type: "timing",
-          duration: 150,
+          duration: 100,
         },
       }}
       {...props}

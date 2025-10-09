@@ -11,17 +11,16 @@
   "devDependencies": {
     "@types/react": "^19",
     "eslint": "^9",
-    "nativewind": "^4.2.1",
     "typescript": "^5"
   },
   "peerDependencies": {
     "@gluestack-ui/core": "^3.0.10",
-    "@gluestack-ui/nativewind-utils": "^1.0.28",
     "@gluestack-ui/utils": "^3.0.7",
+    "expo": ">=54.0.0",
+    "nativewind": ">=4.0.0",
     "react": "*",
     "react-dom": "*",
     "react-native": "^*",
-    "react-native-css-interop": "^0.2.1",
     "react-native-reanimated": ">=4",
     "react-native-svg": ">=15.12"
   },
