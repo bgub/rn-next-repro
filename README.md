@@ -7,7 +7,7 @@ It is based on the fantastic react-native starter template: https://github.com/g
 > **Note**: This template currently uses:
 > - **Tailwind CSS v3** - Utility-first CSS framework
 > - **NativeWind v4** - Tailwind CSS for React Native
-> - **Expo SDK 53** - React Native development platform
+> - **Expo SDK 54** - React Native development platform
 >
 
 ## 🚀 Features
@@ -33,7 +33,7 @@ It is based on the fantastic react-native starter template: https://github.com/g
 |------------------|------------------------------|---------|
 | **Turborepo**    | Monorepo build system        | Latest  |
 | **Next.js**      | React framework for web      | 15.x    |
-| **Expo**         | React Native platform        | 53.x    |
+| **Expo**         | React Native platform        | 54.x    |
 | **React**        | UI library                   | 19.0    |
 | **NativeWind**   | Cross-platform styling       | 4.x     |
 | **gluestack-v3** | Cross-platform UI primitives | 3.x     |
