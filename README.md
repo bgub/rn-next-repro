@@ -43,7 +43,7 @@ It is based on the fantastic react-native starter template: https://github.com/g
 ## 📁 Project Structure
 
 ```
-universal-react-monorepo/
+react-native-starter/
 ├── apps/
 │   ├── mobile/          # Expo React Native app
 │   └── web/             # Next.js web app
