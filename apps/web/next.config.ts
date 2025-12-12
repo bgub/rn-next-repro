@@ -1,10 +1,8 @@
 import { withGluestackUI } from "@gluestack/ui-next-adapter";
 import type { NextConfig } from "next";
+import path from "node:path";
 
 const nextConfig: NextConfig = {
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
   typescript: {
     ignoreBuildErrors: true,
   },
@@ -31,6 +29,27 @@ const nextConfig: NextConfig = {
       ...config.resolve.extensions,
     ];
     return config;
+  },
+  turbopack: {
+    root: path.join(__dirname, '../..'),
+    resolveAlias: {
+      'react-native$': 'react-native-web',
+      'react-native/(.*)$': 'react-native-web/$1',
+    },
+    resolveExtensions: [
+      '.web.js',
+      '.web.jsx',
+      '.web.ts',
+      '.web.tsx',
+      // we need to merge with the default extensions
+      '.js',
+      '.mjs',
+      '.tsx',
+      '.ts',
+      '.jsx',
+      '.json',
+      '.wasm',
+    ],
   },
 };
 
